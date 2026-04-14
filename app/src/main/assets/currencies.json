@@ -1,0 +1,666 @@
+[
+  {
+    "code": "USD",
+    "name": "Dólar Estadounidense"
+  },
+  {
+    "code": "AED",
+    "name": "Dírham de los Emiratos Árabes Unidos"
+  },
+  {
+    "code": "AFN",
+    "name": "Afgani Afgano"
+  },
+  {
+    "code": "ALL",
+    "name": "Lek Albanés"
+  },
+  {
+    "code": "AMD",
+    "name": "Dram Armenio"
+  },
+  {
+    "code": "ANG",
+    "name": "Florín Antillano Neerlandés"
+  },
+  {
+    "code": "AOA",
+    "name": "Kwanza Angoleño"
+  },
+  {
+    "code": "ARS",
+    "name": "Peso Argentino"
+  },
+  {
+    "code": "AUD",
+    "name": "Dólar Australiano"
+  },
+  {
+    "code": "AWG",
+    "name": "Florín Arubeño"
+  },
+  {
+    "code": "AZN",
+    "name": "Manat Azerbaiyano"
+  },
+  {
+    "code": "BAM",
+    "name": "Marco Convertible de Bosnia y Herzegovina"
+  },
+  {
+    "code": "BBD",
+    "name": "Dólar Barbadense"
+  },
+  {
+    "code": "BDT",
+    "name": "Taka Bangladesí"
+  },
+  {
+    "code": "BGN",
+    "name": "Lev Búlgaro"
+  },
+  {
+    "code": "BHD",
+    "name": "Dinar Bareiní"
+  },
+  {
+    "code": "BIF",
+    "name": "Franco Burundés"
+  },
+  {
+    "code": "BMD",
+    "name": "Dólar Bermudeño"
+  },
+  {
+    "code": "BND",
+    "name": "Dólar de Brunéi"
+  },
+  {
+    "code": "BOB",
+    "name": "Boliviano"
+  },
+  {
+    "code": "BRL",
+    "name": "Real Brasileño"
+  },
+  {
+    "code": "BSD",
+    "name": "Dólar Bahameño"
+  },
+  {
+    "code": "BTN",
+    "name": "Ngultrum Butanés"
+  },
+  {
+    "code": "BWP",
+    "name": "Pula Botsuano"
+  },
+  {
+    "code": "BYN",
+    "name": "Rublo Bielorruso"
+  },
+  {
+    "code": "BZD",
+    "name": "Dólar Beliceño"
+  },
+  {
+    "code": "CAD",
+    "name": "Dólar Canadiense"
+  },
+  {
+    "code": "CDF",
+    "name": "Franco Congoleño"
+  },
+  {
+    "code": "CHF",
+    "name": "Franco Suizo"
+  },
+  {
+    "code": "CLF",
+    "name": "Unidad de Fomento Chilena"
+  },
+  {
+    "code": "CLP",
+    "name": "Peso Chileno"
+  },
+  {
+    "code": "CNH",
+    "name": "Yuan Chino (Extracontinental)"
+  },
+  {
+    "code": "CNY",
+    "name": "Yuan Chino"
+  },
+  {
+    "code": "COP",
+    "name": "Peso Colombiano"
+  },
+  {
+    "code": "CRC",
+    "name": "Colón Costarricense"
+  },
+  {
+    "code": "CUP",
+    "name": "Peso Cubano"
+  },
+  {
+    "code": "CVE",
+    "name": "Escudo Caboverdiano"
+  },
+  {
+    "code": "CZK",
+    "name": "Corona Checa"
+  },
+  {
+    "code": "DJF",
+    "name": "Franco Yibutiano"
+  },
+  {
+    "code": "DKK",
+    "name": "Corona Danesa"
+  },
+  {
+    "code": "DOP",
+    "name": "Peso Dominicano"
+  },
+  {
+    "code": "DZD",
+    "name": "Dinar Argelino"
+  },
+  {
+    "code": "EGP",
+    "name": "Libra Egipcia"
+  },
+  {
+    "code": "ERN",
+    "name": "Nakfa Eritreo"
+  },
+  {
+    "code": "ETB",
+    "name": "Birr Etíope"
+  },
+  {
+    "code": "EUR",
+    "name": "Euro"
+  },
+  {
+    "code": "FJD",
+    "name": "Dólar Fiyiano"
+  },
+  {
+    "code": "FKP",
+    "name": "Libra Malvinense"
+  },
+  {
+    "code": "FOK",
+    "name": "Corona Feroesa"
+  },
+  {
+    "code": "GBP",
+    "name": "Libra Esterlina"
+  },
+  {
+    "code": "GEL",
+    "name": "Lari Georgiano"
+  },
+  {
+    "code": "GGP",
+    "name": "Libra de Guernsey"
+  },
+  {
+    "code": "GHS",
+    "name": "Cedi Ghanés"
+  },
+  {
+    "code": "GIP",
+    "name": "Libra Gibraltareña"
+  },
+  {
+    "code": "GMD",
+    "name": "Dalasi Gambiano"
+  },
+  {
+    "code": "GNF",
+    "name": "Franco Guineano"
+  },
+  {
+    "code": "GTQ",
+    "name": "Quetzal Guatemalteco"
+  },
+  {
+    "code": "GYD",
+    "name": "Dólar Guyanés"
+  },
+  {
+    "code": "HKD",
+    "name": "Dólar de Hong Kong"
+  },
+  {
+    "code": "HNL",
+    "name": "Lempira Hondureño"
+  },
+  {
+    "code": "HRK",
+    "name": "Kuna Croata"
+  },
+  {
+    "code": "HTG",
+    "name": "Gourde Haitiano"
+  },
+  {
+    "code": "HUF",
+    "name": "Forinto Húngaro"
+  },
+  {
+    "code": "IDR",
+    "name": "Rupia Indonesia"
+  },
+  {
+    "code": "ILS",
+    "name": "Nuevo Séquel Israelí"
+  },
+  {
+    "code": "IMP",
+    "name": "Libra Manesa"
+  },
+  {
+    "code": "INR",
+    "name": "Rupia India"
+  },
+  {
+    "code": "IQD",
+    "name": "Dinar Iraquí"
+  },
+  {
+    "code": "IRR",
+    "name": "Rial Iraní"
+  },
+  {
+    "code": "ISK",
+    "name": "Corona Islandesa"
+  },
+  {
+    "code": "JEP",
+    "name": "Libra de Jersey"
+  },
+  {
+    "code": "JMD",
+    "name": "Dólar Jamaiquino"
+  },
+  {
+    "code": "JOD",
+    "name": "Dinar Jordano"
+  },
+  {
+    "code": "JPY",
+    "name": "Yen Japonés"
+  },
+  {
+    "code": "KES",
+    "name": "Chelín Keniano"
+  },
+  {
+    "code": "KGS",
+    "name": "Som Kirguís"
+  },
+  {
+    "code": "KHR",
+    "name": "Riel Camboyano"
+  },
+  {
+    "code": "KID",
+    "name": "Dólar Kiribatiano"
+  },
+  {
+    "code": "KMF",
+    "name": "Franco Comorense"
+  },
+  {
+    "code": "KRW",
+    "name": "Won Surcoreano"
+  },
+  {
+    "code": "KWD",
+    "name": "Dinar Kuwaití"
+  },
+  {
+    "code": "KYD",
+    "name": "Dólar de las Islas Caimán"
+  },
+  {
+    "code": "KZT",
+    "name": "Tenge Kazajo"
+  },
+  {
+    "code": "LAK",
+    "name": "Kip Laosiano"
+  },
+  {
+    "code": "LBP",
+    "name": "Libra Libanesa"
+  },
+  {
+    "code": "LKR",
+    "name": "Rupia De Sri Lanka"
+  },
+  {
+    "code": "LRD",
+    "name": "Dólar Liberiano"
+  },
+  {
+    "code": "LSL",
+    "name": "Loti Lesotense"
+  },
+  {
+    "code": "LYD",
+    "name": "Dinar Libio"
+  },
+  {
+    "code": "MAD",
+    "name": "Dírham Marroquí"
+  },
+  {
+    "code": "MDL",
+    "name": "Leu Moldavo"
+  },
+  {
+    "code": "MGA",
+    "name": "Ariary Malgache"
+  },
+  {
+    "code": "MKD",
+    "name": "Dinar Maderonio"
+  },
+  {
+    "code": "MMK",
+    "name": "Kyat Birmano"
+  },
+  {
+    "code": "MNT",
+    "name": "Tugrik Mongol"
+  },
+  {
+    "code": "MOP",
+    "name": "Pataca Macaense"
+  },
+  {
+    "code": "MRU",
+    "name": "Ouguiya Mauritano"
+  },
+  {
+    "code": "MUR",
+    "name": "Rupia de Mauricio"
+  },
+  {
+    "code": "MVR",
+    "name": "Rufiyaa Maldiva"
+  },
+  {
+    "code": "MWK",
+    "name": "Kwacha Malauí"
+  },
+  {
+    "code": "MXN",
+    "name": "Peso Mexicano"
+  },
+  {
+    "code": "MYR",
+    "name": "Ringgit Malayo"
+  },
+  {
+    "code": "MZN",
+    "name": "Metical Mozambiqueño"
+  },
+  {
+    "code": "NAD",
+    "name": "Dólar Namibio"
+  },
+  {
+    "code": "NGN",
+    "name": "Naira Nigeriano"
+  },
+  {
+    "code": "NIO",
+    "name": "Córdoba Nicaragüense"
+  },
+  {
+    "code": "NOK",
+    "name": "Corona Noruega"
+  },
+  {
+    "code": "NPR",
+    "name": "Rupia Nepalí"
+  },
+  {
+    "code": "NZD",
+    "name": "Dólar Neozelandés"
+  },
+  {
+    "code": "OMR",
+    "name": "Rial Omaní"
+  },
+  {
+    "code": "PAB",
+    "name": "Balboa Panameño"
+  },
+  {
+    "code": "PEN",
+    "name": "Sol Peruano"
+  },
+  {
+    "code": "PGK",
+    "name": "Kina Papú"
+  },
+  {
+    "code": "PHP",
+    "name": "Peso Filipino"
+  },
+  {
+    "code": "PKR",
+    "name": "Rupia Pakistaní"
+  },
+  {
+    "code": "PLN",
+    "name": "Zloty Polaco"
+  },
+  {
+    "code": "PYG",
+    "name": "Guaraní Paraguayo"
+  },
+  {
+    "code": "QAR",
+    "name": "Rial Catarí"
+  },
+  {
+    "code": "RON",
+    "name": "Leu Rumano"
+  },
+  {
+    "code": "RSD",
+    "name": "Dinar Serbio"
+  },
+  {
+    "code": "RUB",
+    "name": "Rublo Ruso"
+  },
+  {
+    "code": "RWF",
+    "name": "Franco Ruandés"
+  },
+  {
+    "code": "SAR",
+    "name": "Riyal Saudí"
+  },
+  {
+    "code": "SBD",
+    "name": "Dólar de las Islas Salomón"
+  },
+  {
+    "code": "SCR",
+    "name": "Rupia de Seychelles"
+  },
+  {
+    "code": "SDG",
+    "name": "Libra Sudanesa"
+  },
+  {
+    "code": "SEK",
+    "name": "Corona Sueca"
+  },
+  {
+    "code": "SGD",
+    "name": "Dólar Singapurense"
+  },
+  {
+    "code": "SHP",
+    "name": "Libra de Santa Elena"
+  },
+  {
+    "code": "SLE",
+    "name": "Leone de Sierra Leona"
+  },
+  {
+    "code": "SLL",
+    "name": "Leone de Sierra Leona (Antiguo)"
+  },
+  {
+    "code": "SOS",
+    "name": "Chelín Somalí"
+  },
+  {
+    "code": "SRD",
+    "name": "Dólar Surinamés"
+  },
+  {
+    "code": "SSP",
+    "name": "Libra Sursudanesa"
+  },
+  {
+    "code": "STN",
+    "name": "Dobra Santotomense"
+  },
+  {
+    "code": "SYP",
+    "name": "Libra Siria"
+  },
+  {
+    "code": "SZL",
+    "name": "Lilangeni Suazi"
+  },
+  {
+    "code": "THB",
+    "name": "Baht Tailandés"
+  },
+  {
+    "code": "TJS",
+    "name": "Somoni Tayiko"
+  },
+  {
+    "code": "TMT",
+    "name": "Manat Turcomano"
+  },
+  {
+    "code": "TND",
+    "name": "Dinar Tunecino"
+  },
+  {
+    "code": "TOP",
+    "name": "Paʻanga Tongano"
+  },
+  {
+    "code": "TRY",
+    "name": "Lira Turca"
+  },
+  {
+    "code": "TTD",
+    "name": "Dólar de Trinidad Y Tobago"
+  },
+  {
+    "code": "TVD",
+    "name": "Dólar Tuvaluano"
+  },
+  {
+    "code": "TWD",
+    "name": "Nuevo Dólar Taiwanés"
+  },
+  {
+    "code": "TZS",
+    "name": "Chelín Tanzano"
+  },
+  {
+    "code": "UAH",
+    "name": "Grivna Ucraniana"
+  },
+  {
+    "code": "UGX",
+    "name": "Chelín Ugandés"
+  },
+  {
+    "code": "UYU",
+    "name": "Peso Uruguayo"
+  },
+  {
+    "code": "UZS",
+    "name": "Som Uzbeko"
+  },
+  {
+    "code": "VES",
+    "name": "Bolívar Soberano Venezolano"
+  },
+  {
+    "code": "VND",
+    "name": "Dong Vietnamita"
+  },
+  {
+    "code": "VUV",
+    "name": "Vatu Vanuatuense"
+  },
+  {
+    "code": "WST",
+    "name": "Tala Samoano"
+  },
+  {
+    "code": "XAF",
+    "name": "Franco CFA de África Central"
+  },
+  {
+    "code": "XCD",
+    "name": "Dólar del Caribe Oriental"
+  },
+  {
+    "code": "XCG",
+    "name": "Florín Caribeño"
+  },
+  {
+    "code": "XDR",
+    "name": "Derechos Especiales de Giro"
+  },
+  {
+    "code": "XOF",
+    "name": "Franco CFA de África Occidental"
+  },
+  {
+    "code": "XPF",
+    "name": "Franco CFP"
+  },
+  {
+    "code": "YER",
+    "name": "Rial Yemení"
+  },
+  {
+    "code": "ZAR",
+    "name": "Rand Sudafricano"
+  },
+  {
+    "code": "ZMW",
+    "name": "Kwacha Zambiano"
+  },
+  {
+    "code": "ZWG",
+    "name": "Oro Zimbabuense"
+  },
+  {
+    "code": "ZWL",
+    "name": "Dólar Zimbabuense"
+  }
+]

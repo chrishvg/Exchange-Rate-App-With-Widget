@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tasa de Cambio</string>
+    <string name="last_updated">Última act: %1$s</string>
+    <string name="loading">Cargando...</string>
+    <string name="error_fetching">Error al obtener datos</string>
+    <string name="base_currency">Divisa Base</string>
+    <string name="target_currency">Divisa Objetivo</string>
+</resources>
