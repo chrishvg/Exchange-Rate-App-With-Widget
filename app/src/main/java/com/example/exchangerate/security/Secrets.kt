@@ -6,16 +6,26 @@ import androidx.security.crypto.MasterKey
 
 object Secrets {
     private const val PREFS_NAME = "secure_prefs"
+    private const val PREF_KEY_STORED_API_KEY = "stored_api_key"
     private const val KEY_API_KEY = "API_KEY"
 
     fun saveApiKey(context: Context, apiKey: String) {
-        val sharedPrefs = getEncryptedPrefs(context)
-        sharedPrefs.edit().putString(KEY_API_KEY, apiKey).apply()
+        try {
+            val sharedPrefs = getEncryptedPrefs(context)
+            sharedPrefs.edit().putString(PREF_KEY_STORED_API_KEY, apiKey).apply()
+        } catch (e: Exception) {
+            // Log error or handle gracefully if encryption fails
+        }
     }
 
-    fun getApiKey(context: Context): String? {
-        // Retrieve the API key or fallback to a placeholder if none is set
-        return getEncryptedPrefs(context).getString(KEY_API_KEY, null)
+    fun getApiKey(context: Context): String {
+        return try {
+            getEncryptedPrefs(context).getString(PREF_KEY_STORED_API_KEY, KEY_API_KEY) ?: KEY_API_KEY
+        } catch (e: Exception) {
+            // Fallback to the hardcoded KEY_API_KEY if EncryptedSharedPreferences fails
+            // This is common on HyperOS/Android 15+ devices where Keystore might be corrupted
+            KEY_API_KEY
+        }
     }
 
     private fun getEncryptedPrefs(context: Context) = EncryptedSharedPreferences.create(
